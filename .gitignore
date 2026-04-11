@@ -1,0 +1,7 @@
+*.o
+wtype
+*-protocol.c
+*-protocol.h
+.DS_Store
+*~
+*.swp
